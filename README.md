@@ -12,9 +12,9 @@
 
 - 🎓 Graduada em Ciência da Computação pela UniFavip Wyden.
 - 💼 Assistente de TI no Hospital Mestre Vitalino.
-- 📊 Interesse em Análise de Dados, Business Intelligence e visualização de informações.
-- 📋 Interesse em Gestão de Projetos, planejamento e acompanhamento de resultados.
-- 💡 Entusiasta de Inteligência Artificial, inovação e desenvolvimento de soluções tecnológicas.
+- 📊 Análise de Dados, Business Intelligence e visualização de informações.
+- 📋 Gestão de Projetos, planejamento e acompanhamento de resultados.
+- 💡 Inteligência Artificial, inovação e desenvolvimento de soluções tecnológicas.
 
 Acredito no aprendizado contínuo e na tecnologia como ferramenta para resolver problemas e transformar ideias em resultados.
 
