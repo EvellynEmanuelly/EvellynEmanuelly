@@ -50,6 +50,8 @@ Acredito no aprendizado contínuo e na tecnologia como ferramenta para resolver 
   <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat-square&logo=intellijidea&logoColor=white" />
   <img src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat-square&logoColor=white" />
   <img src="https://img.shields.io/badge/PapaParse-21A366?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft_Office-D83B01?style=flat-square&logo=microsoftoffice&logoColor=white" />
+  <img src="https://img.shields.io/badge/Google_Workspace-4285F4?style=flat-square&logo=google&logoColor=white" />
 </p>
 
 ### Projetos em destaque
