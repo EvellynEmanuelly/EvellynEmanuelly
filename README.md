@@ -10,7 +10,7 @@
 
 ### Sobre mim
 
-- 🎓 Graduada em Ciência da Computação pela UniFavip Wyden.
+- 🎓 Formanda em Ciência da Computação pela UniFavip Wyden (colação de grau em março de 2027).
 - 💼 Assistente de TI no Hospital Mestre Vitalino.
 - 📊 Análise de Dados, Business Intelligence e visualização de informações.
 - 📋 Gestão de Projetos, planejamento e acompanhamento de resultados.
@@ -65,7 +65,7 @@ Acredito no aprendizado contínuo e na tecnologia como ferramenta para resolver 
 ### Conecte-se comigo
 
 <p>
-  <a href="https://www.linkedin.com/in/evellyn-emanuelly/" target="_blank">
+  <a href="https://www.linkedin.com/in/evellynemanuelly" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://www.instagram.com/evellynnemanuellyy" target="_blank">
