@@ -62,6 +62,8 @@ Acredito no aprendizado contínuo e na tecnologia como ferramenta para resolver 
 - 🎓 [JavaCrud](https://github.com/EvellynEmanuelly/JavaCrud) — sistema de gerenciamento de alunos em Java com SQLite, aplicando POO e DAO.
 - 🌐 [Unity Project](https://github.com/EvellynEmanuelly/Unity-Project) — site em HTML, CSS e PHP com navbar, tema claro/escuro e formulário.
 
+🌐 **Portfólio:** [evellynemanuelly.github.io](https://evellynemanuelly.github.io)
+
 ### Conecte-se comigo
 
 <p>
