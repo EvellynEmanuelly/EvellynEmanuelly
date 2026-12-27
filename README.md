@@ -70,7 +70,7 @@ Acredito no aprendizado contínuo e na tecnologia como ferramenta para resolver 
   <a href="https://github.com/EvellynEmanuelly/Spotify---Dashboard"><img src="assets/card-spotify-dashboard.svg" alt="Spotify Dashboard" width="49%" /></a>
 </p>
 <p align="center">
-  <a href="https://github.com/EvellynEmanuelly/Heath-App"><img src="assets/card-health-app.svg" alt="Health-App" width="49%" /></a>
+  <a href="https://github.com/EvellynEmanuelly/Health-App"><img src="assets/card-health-app.svg" alt="Health-App" width="49%" /></a>
   <a href="https://github.com/EvellynEmanuelly/JavaCrud"><img src="assets/card-javacrud.svg" alt="JavaCrud" width="49%" /></a>
 </p>
 <p align="center">
